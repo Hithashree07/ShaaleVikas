@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\drawable_spinner_background.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\drawable\\spinner_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_item_impact.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\item_impact.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_dialog_pledge.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\dialog_pledge.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_activity_need_detail.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\activity_need_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\drawable_broken_school_benches.png.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\drawable\\broken_school_benches.png"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_item_donor.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\item_donor.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_item_need.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\item_need.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_fragment_impact.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\fragment_impact.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_fragment_dashboard.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_activity_add_need.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\activity_add_need.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\menu_main_menu.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\menu\\main_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_item_donation.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\item_donation.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_fragment_donor_hall.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\fragment_donor_hall.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_item_pledge.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\item_pledge.xml"
+    },
+    {
+        "merged": "com.shaalevikas.app-debug-57:/drawable_broken_school_benches.png.flat",
+        "source": "com.shaalevikas.app-main-59:/drawable/broken_school_benches.png"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\drawable_placeholder_image.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\drawable\\placeholder_image.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\drawable_broken_school_benches_1778592015317.png.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\drawable\\broken_school_benches_1778592015317.png"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\layout_dialog_donation.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\layout\\dialog_donation.xml"
+    },
+    {
+        "merged": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-debug-57:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\hitha\\.gradle\\daemon\\8.7\\com.shaalevikas.app-main-59:\\menu\\bottom_nav_menu.xml"
+    }
+]

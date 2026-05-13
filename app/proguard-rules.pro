@@ -1,0 +1,2 @@
+-keep class com.shaalevikas.app.models.** { *; }
+-keep class com.google.firebase.** { *; }

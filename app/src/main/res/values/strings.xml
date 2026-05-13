@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shaale-Vikas</string>
+    <string name="app_subtitle">School-Alumni Bridge</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_donors">Donors</string>
+    <string name="nav_impact">Impact</string>
+    <string name="nav_profile">Profile</string>
+</resources>

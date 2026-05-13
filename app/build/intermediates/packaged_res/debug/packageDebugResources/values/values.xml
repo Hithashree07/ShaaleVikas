@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF6F00</color>
+    <color name="background">#F5F7FA</color>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#E3F2FD</color>
+    <color name="priority_high">#D32F2F</color>
+    <color name="priority_low">#388E3C</color>
+    <color name="priority_medium">#F57C00</color>
+    <color name="status_completed">#388E3C</color>
+    <color name="status_in_progress">#1565C0</color>
+    <color name="status_open">#F57C00</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <string name="app_name">Shaale-Vikas</string>
+    <string name="app_subtitle">School-Alumni Bridge</string>
+    <string name="gcm_defaultSenderId" translatable="false">479817448145</string>
+    <string name="google_api_key" translatable="false">AIzaSyC-nVYGV2jbmpIr6drJ1nZokfW5EgdYU48</string>
+    <string name="google_app_id" translatable="false">1:479817448145:android:e47ff4ec178aee3886e3f0</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyC-nVYGV2jbmpIr6drJ1nZokfW5EgdYU48</string>
+    <string name="google_storage_bucket" translatable="false">shaale-vikas-22139.firebasestorage.app</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_donors">Donors</string>
+    <string name="nav_impact">Impact</string>
+    <string name="nav_profile">Profile</string>
+    <string name="project_id" translatable="false">shaale-vikas-22139</string>
+    <style name="Theme.ShaalVikas" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+    <style name="Theme.ShaalVikas.Splash" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:windowBackground">@color/primary</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
