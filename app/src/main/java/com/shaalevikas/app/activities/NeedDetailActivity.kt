@@ -19,8 +19,6 @@ import android.net.Uri
 import androidx.activity.result.contract.ActivityResultContracts
 import kotlinx.coroutines.launch
 
-
-
 class NeedDetailActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityNeedDetailBinding
